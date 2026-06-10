@@ -1,0 +1,89 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "almond",
+  "name": "Dawn for Creation Ministries",
+  "colors": {
+    "primary": "#848c8e",
+    "light": "#11161e",
+    "dark": "#cfd0d2"
+  },
+  "favicon": "https://media.brand.dev/2b01fe20-c04b-4a1d-a2f9-1d2789c50a7a.jpg",
+  "logo": {
+    "light": "https://media.brand.dev/5ffd6ce4-2434-4b4b-920a-f8cacac8b48b.svg",
+    "dark": "https://media.brand.dev/5ffd6ce4-2434-4b4b-920a-f8cacac8b48b.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Contact Us",
+        "href": "mailto:info@dawnforcreationministries.org"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Get Involved",
+      "href": "/community/join"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Welcome",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "our-mission",
+              "what-we-offer"
+            ]
+          },
+          {
+            "group": "Programs",
+            "pages": [
+              "programs/overview",
+              "programs/discipleship",
+              "programs/outreach",
+              "programs/youth"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "resources/devotionals",
+              "resources/study-guides",
+              "resources/media"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Community",
+        "groups": [
+          {
+            "group": "Get Involved",
+            "pages": [
+              "community/join",
+              "community/small-groups",
+              "community/volunteering",
+              "community/events"
+            ]
+          },
+          {
+            "group": "Support",
+            "pages": [
+              "support/giving",
+              "support/prayer-requests",
+              "support/contact"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/Swarup-roxx0440-ops"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "projectType": "saas",
+  "projectName": "Dawn for Creation Ministries",
+  "projectDescription": "Dawn for Creation Ministries (DCM) is a faith-based organization providing resources, community, and programs to help individuals grow in their faith and connect with their purpose.",
+  "theme": "almond",
+  "primaryColor": "#848c8e",
+  "lightColor": "#11161e",
+  "darkColor": "#cfd0d2",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Welcome",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "our-mission",
+              "what-we-offer"
+            ]
+          },
+          {
+            "group": "Programs",
+            "pages": [
+              "programs/overview",
+              "programs/discipleship",
+              "programs/outreach",
+              "programs/youth"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "resources/devotionals",
+              "resources/study-guides",
+              "resources/media"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Community",
+        "groups": [
+          {
+            "group": "Get Involved",
+            "pages": [
+              "community/join",
+              "community/small-groups",
+              "community/volunteering",
+              "community/events"
+            ]
+          },
+          {
+            "group": "Support",
+            "pages": [
+              "support/giving",
+              "support/prayer-requests",
+              "support/contact"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Faith formation and discipleship programs",
+    "Community outreach and service initiatives",
+    "Youth and family ministry",
+    "Devotional and study resources",
+    "Small groups and community gatherings",
+    "Prayer and pastoral support",
+    "Volunteer and giving opportunities",
+    "Online media and sermon library"
+  ],
+  "publicApiSurface": [
+    "Program enrollment",
+    "Event registration",
+    "Prayer request submission",
+    "Online giving portal",
+    "Resource downloads",
+    "Small group finder",
+    "Volunteer sign-up",
+    "Contact and support"
+  ]
+}
